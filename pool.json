@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "updated": "2026-12-24T23:26:02",
+  "note": "每个 /24 的历史命中情况，脚本自动维护",
+  "cidrs": {
+    "162.159.192.0/24": {
+      "status": "cold",
+      "probes": 19,
+      "success": 1,
+      "best_rtt": 723,
+      "consecutive_zero": 2,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": "2026-12-24T23:19:04"
+    },
+    "162.159.193.0/24": {
+      "status": "cold",
+      "probes": 18,
+      "success": 1,
+      "best_rtt": 806,
+      "consecutive_zero": 1,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": "2026-12-24T23:23:10"
+    },
+    "162.159.195.0/24": {
+      "status": "dead",
+      "probes": 12,
+      "success": 0,
+      "best_rtt": null,
+      "consecutive_zero": 3,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": null
+    },
+    "162.159.204.0/24": {
+      "status": "dead",
+      "probes": 14,
+      "success": 0,
+      "best_rtt": null,
+      "consecutive_zero": 3,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": null
+    },
+    "188.114.96.0/24": {
+      "status": "active",
+      "probes": 22,
+      "success": 4,
+      "best_rtt": 1511,
+      "consecutive_zero": 0,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": "2026-12-24T23:26:02"
+    },
+    "188.114.97.0/24": {
+      "status": "active",
+      "probes": 19,
+      "success": 2,
+      "best_rtt": 1856,
+      "consecutive_zero": 0,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": "2026-12-24T23:26:02"
+    },
+    "188.114.98.0/24": {
+      "status": "active",
+      "probes": 20,
+      "success": 3,
+      "best_rtt": 601,
+      "consecutive_zero": 0,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": "2026-12-24T23:26:02"
+    },
+    "188.114.99.0/24": {
+      "status": "active",
+      "probes": 21,
+      "success": 3,
+      "best_rtt": 718,
+      "consecutive_zero": 0,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": "2026-12-24T23:26:02"
+    },
+    "188.114.121.0/24": {
+      "status": "dead",
+      "probes": 12,
+      "success": 0,
+      "best_rtt": null,
+      "consecutive_zero": 3,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": null
+    },
+    "188.114.113.0/24": {
+      "status": "dead",
+      "probes": 11,
+      "success": 0,
+      "best_rtt": null,
+      "consecutive_zero": 3,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": null
+    },
+    "188.114.118.0/24": {
+      "status": "cold",
+      "probes": 7,
+      "success": 0,
+      "best_rtt": null,
+      "consecutive_zero": 2,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": null
+    },
+    "162.159.201.0/24": {
+      "status": "cold",
+      "probes": 6,
+      "success": 0,
+      "best_rtt": null,
+      "consecutive_zero": 2,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": null
+    },
+    "188.114.129.0/24": {
+      "status": "cold",
+      "probes": 3,
+      "success": 0,
+      "best_rtt": null,
+      "consecutive_zero": 1,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": null
+    },
+    "162.159.219.0/24": {
+      "status": "cold",
+      "probes": 3,
+      "success": 0,
+      "best_rtt": null,
+      "consecutive_zero": 1,
+      "last_probe": "2026-12-24T23:26:02",
+      "last_success": null
+    }
+  }
+}

@@ -1,0 +1,667 @@
+{
+  "generated_at": "2026-12-24T23:26:02",
+  "total": 60,
+  "usable": 4,
+  "results": [
+    {
+      "ip": "188.114.98.219",
+      "cidr": "188.114.98.0/24",
+      "known": true,
+      "samples": [
+        601,
+        null
+      ],
+      "rtt": 601,
+      "hits": "1/2"
+    },
+    {
+      "ip": "188.114.99.231",
+      "cidr": "188.114.99.0/24",
+      "known": true,
+      "samples": [
+        718,
+        null
+      ],
+      "rtt": 718,
+      "hits": "1/2"
+    },
+    {
+      "ip": "188.114.97.64",
+      "cidr": "188.114.97.0/24",
+      "known": true,
+      "samples": [
+        628,
+        3084
+      ],
+      "rtt": 1856,
+      "hits": "2/2"
+    },
+    {
+      "ip": "188.114.96.233",
+      "cidr": "188.114.96.0/24",
+      "known": true,
+      "samples": [
+        3299,
+        2451
+      ],
+      "rtt": 2875,
+      "hits": "2/2"
+    },
+    {
+      "ip": "188.114.121.20",
+      "cidr": "188.114.121.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.96.161",
+      "cidr": "188.114.96.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.193.68",
+      "cidr": "162.159.193.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.193.171",
+      "cidr": "162.159.193.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.97.93",
+      "cidr": "188.114.97.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.204.232",
+      "cidr": "162.159.204.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.204.16",
+      "cidr": "162.159.204.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.96.217",
+      "cidr": "188.114.96.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.96.196",
+      "cidr": "188.114.96.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.129.153",
+      "cidr": "188.114.129.0/24",
+      "known": false,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.96.164",
+      "cidr": "188.114.96.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.99.155",
+      "cidr": "188.114.99.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.121.1",
+      "cidr": "188.114.121.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.118.232",
+      "cidr": "188.114.118.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.201.168",
+      "cidr": "162.159.201.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.96.1",
+      "cidr": "188.114.96.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.98.174",
+      "cidr": "188.114.98.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.204.152",
+      "cidr": "162.159.204.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.97.11",
+      "cidr": "188.114.97.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.98.154",
+      "cidr": "188.114.98.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.99.106",
+      "cidr": "188.114.99.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.195.196",
+      "cidr": "162.159.195.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.201.7",
+      "cidr": "162.159.201.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.193.1",
+      "cidr": "162.159.193.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.113.115",
+      "cidr": "188.114.113.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.121.196",
+      "cidr": "188.114.121.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.192.50",
+      "cidr": "162.159.192.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.97.1",
+      "cidr": "188.114.97.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.118.132",
+      "cidr": "188.114.118.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.192.1",
+      "cidr": "162.159.192.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.96.249",
+      "cidr": "188.114.96.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.192.98",
+      "cidr": "162.159.192.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.121.90",
+      "cidr": "188.114.121.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.193.102",
+      "cidr": "162.159.193.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.193.6",
+      "cidr": "162.159.193.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.195.82",
+      "cidr": "162.159.195.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.113.126",
+      "cidr": "188.114.113.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.193.195",
+      "cidr": "162.159.193.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.219.1",
+      "cidr": "162.159.219.0/24",
+      "known": false,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.192.101",
+      "cidr": "162.159.192.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.118.141",
+      "cidr": "188.114.118.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.219.45",
+      "cidr": "162.159.219.0/24",
+      "known": false,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.219.225",
+      "cidr": "162.159.219.0/24",
+      "known": false,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.98.61",
+      "cidr": "188.114.98.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.113.79",
+      "cidr": "188.114.113.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.99.47",
+      "cidr": "188.114.99.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.193.31",
+      "cidr": "162.159.193.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.201.191",
+      "cidr": "162.159.201.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.204.18",
+      "cidr": "162.159.204.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.118.186",
+      "cidr": "188.114.118.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.129.109",
+      "cidr": "188.114.129.0/24",
+      "known": false,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.98.230",
+      "cidr": "188.114.98.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "162.159.193.207",
+      "cidr": "162.159.193.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.99.99",
+      "cidr": "188.114.99.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.99.220",
+      "cidr": "188.114.99.0/24",
+      "known": true,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    },
+    {
+      "ip": "188.114.129.1",
+      "cidr": "188.114.129.0/24",
+      "known": false,
+      "samples": [
+        null,
+        null
+      ],
+      "rtt": null,
+      "hits": "0/2"
+    }
+  ]
+}

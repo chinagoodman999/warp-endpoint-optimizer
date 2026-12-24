@@ -1,0 +1,13 @@
+# 临时工作目录（mihomo 测试配置、日志、测试身份）
+.work/
+
+# ⚠️ 含真实 WARP 私钥的文件，永远不要提交
+out/candidates.yaml
+out/best.yaml
+
+# 日志与临时产物
+out/*.log
+out/run.log
+
+# macOS
+.DS_Store

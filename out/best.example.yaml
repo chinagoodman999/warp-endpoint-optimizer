@@ -1,0 +1,78 @@
+# 由 warp_optimize.py 生成
+# 时间：2026-12-24T23:26:02   实测可用 4/60
+#
+# ⚠️ 这里的 private-key / ip / ipv6 是【测试身份】的，直接贴进来会把你现在
+#    那个跑得快的老身份替换掉。正确用法只有两种：
+#    ① 只抄 server：把你现有节点的 server 改成下面某个 IP，其余字段一个字不动
+#    ② 想连测试身份：把 private-key / ip / ipv6 换成你自己的三行
+#
+# 纯 endpoint 列表见同目录 endpoints.txt
+proxies:
+- name: warp-best1
+  type: wireguard
+  server: 188.114.98.219
+  port: 2408
+  ip: 请填写你自己的-IPv4
+  ipv6: 请填写你自己的-IPv6
+  private-key: 请填写你自己的-WARP-私钥
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  allowed-ips:
+  - 0.0.0.0/0
+  - ::/0
+  udp: true
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+- name: warp-best2
+  type: wireguard
+  server: 188.114.99.231
+  port: 2408
+  ip: 请填写你自己的-IPv4
+  ipv6: 请填写你自己的-IPv6
+  private-key: 请填写你自己的-WARP-私钥
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  allowed-ips:
+  - 0.0.0.0/0
+  - ::/0
+  udp: true
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+- name: warp-best3
+  type: wireguard
+  server: 188.114.97.64
+  port: 2408
+  ip: 请填写你自己的-IPv4
+  ipv6: 请填写你自己的-IPv6
+  private-key: 请填写你自己的-WARP-私钥
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  allowed-ips:
+  - 0.0.0.0/0
+  - ::/0
+  udp: true
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
+- name: warp-best4
+  type: wireguard
+  server: 188.114.96.233
+  port: 2408
+  ip: 请填写你自己的-IPv4
+  ipv6: 请填写你自己的-IPv6
+  private-key: 请填写你自己的-WARP-私钥
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  allowed-ips:
+  - 0.0.0.0/0
+  - ::/0
+  udp: true
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 1.0.0.1
